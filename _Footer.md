@@ -6,3 +6,4 @@
 
 ![Dokdo](https://user-images.githubusercontent.com/64857667/206093072-f0cff888-6788-4c59-9bea-a6805b2ab6d8.JPG)
 
+- 드론 직접촬영 / 독도 선착장과 동서도 사이 / Dimention: 3(RGB) / 800*530
