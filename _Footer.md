@@ -4,5 +4,5 @@
 
 # PCA 작업용 사진입니다.
 
-![Dokdo_dock](https://user-images.githubusercontent.com/64857667/206085612-4b92ccc2-cffa-4772-8b33-fd73b0be6cf3.JPG)
+![Dokdo](https://user-images.githubusercontent.com/64857667/206093072-f0cff888-6788-4c59-9bea-a6805b2ab6d8.JPG)
 
